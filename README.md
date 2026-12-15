@@ -36,6 +36,7 @@ Estudante de Análise e Desenvolvimento de Sistemas (Anhanguera), com formação
 |---|---|
 | [🛍️ Banco de Dados — Loja](https://github.com/larissagabriella928-lgtm/projeto-banco-de-dados-loja) | Modelagem relacional, SQL, JOINs, agrupamentos, subconsultas e views |
 | [🎧 Sistema de Chamados de Suporte](https://github.com/larissagabriella928-lgtm/sistema-chamados-suporte) | Python, SQLite, regras de suporte técnico e testes automatizados |
+| [📊 Dashboard de Vendas da Loja](https://larissagabriella928-lgtm.github.io/dashboard-loja.html) | Indicadores de vendas a partir de consultas SQL: faturamento, ticket médio, categorias e estoque baixo |
 | [💗 Portfólio pessoal](https://larissagabriella928-lgtm.github.io/) | HTML e CSS, apresentação profissional e currículo online |
 
 ## 🎓 Formação
